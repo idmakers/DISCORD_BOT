@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  discord-bot:
+    build: .
+    restart: always
+    environment:
+          - TZ=Asia/Taipei
+    # 載入 .env 檔案中的環境變數
+    env_file:
+      - .env
